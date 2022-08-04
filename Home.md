@@ -1,1 +1,1 @@
-Welcome to the SVVSD-DeepRacer wiki!
+Welcome to the SVVSD DeepRacer wiki!
